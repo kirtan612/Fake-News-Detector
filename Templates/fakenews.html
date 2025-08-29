@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fake News Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+    <div class="container">
+        <h1 style="display: flex">Fake News Detector</h1>
+        <div class="result" style="white-space: pre-line;">
+            {{ result|safe }}
+        </div>
+        <a href="/" class="back-link">Check Another News</a>
+    </div>
+</body>
+</html>
